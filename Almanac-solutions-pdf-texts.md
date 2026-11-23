@@ -1,4 +1,4 @@
-> A copy of [docs/almanac/solutions/pdf-texts.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/solutions/pdf-texts.md) at commit `1eb38f5`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/almanac/solutions/pdf-texts.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/solutions/pdf-texts.md) at commit `700a395`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 # Texts of PDFs
 

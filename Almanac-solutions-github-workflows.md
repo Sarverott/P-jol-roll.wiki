@@ -1,4 +1,4 @@
-> A copy of [docs/almanac/solutions/github-workflows.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/solutions/github-workflows.md) at commit `1eb38f5`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/almanac/solutions/github-workflows.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/solutions/github-workflows.md) at commit `700a395`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 # GitHub workflows and the loop
 
@@ -15,6 +15,10 @@
   approving them is the owner's.
 - The version is bumped in pre-commit, before the message is checked: a
   header over 100 characters leaves the bump behind.
+- The workflow's token reaches the issues and milestones of its repository,
+  never a project of a user: the devlog's board is brought from a terminal
+  (`task github:devlog`, gh with the scope `project`), the issues by
+  `devlog.yml` as well (phase 28).
 
 ## Cases
 
