@@ -1,0 +1,29 @@
+> A copy of [docs/almanac/solutions/hugging-face.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/solutions/hugging-face.md) at commit `1eb38f5`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+
+# Hugging Face
+
+What the hub does to a push, learnt by pushing 165 thousand files.
+
+- **128 commits an hour per repository.** The 129th gets 429 and "retry in
+  about 1 hour". `push` waits that out and sends the same commit again;
+  commits hold 1000 files, so an hour moves 128 thousand.
+- **A text with control characters is binary to it.** One such file refuses
+  the whole commit. Texts are made clean (`printable()`), and `push` holds
+  back any that are not and names them.
+- **A push never deletes.** Files that went away here stay there until
+  `task resources:prune` (it asks first, and never touches the bucket).
+- **The bucket is not git.** Raw files go there by their own sync and are
+  never pruned: a file may live on one machine only.
+- **The space mounts the bucket at `/data`.** The image keeps its cache
+  and logs there by default, so the space's `Dockerfile` moves them to
+  `/tmp`; otherwise each page read lands in the bucket.
+- Pushing is the owner's move; agents prepare and check (AGENTS.md rule 5).
+
+## Cases
+
+- [Hugging Face refuses the 129th commit of an hour](Almanac-cataclistics-hub-commit-limit)
+- [A markdown text taken for a binary file](Almanac-cataclistics-hub-binary-text)
+- [The demo space keeps files of its old version](Almanac-cataclistics-hub-push-never-deletes)
+- [The demo space writes its cache into the bucket](Almanac-cataclistics-space-cache-in-bucket)
+
+See also [the guide](https://github.com/Sarverott/P-jol-roll/blob/development/docs/guides/huggingface.md).

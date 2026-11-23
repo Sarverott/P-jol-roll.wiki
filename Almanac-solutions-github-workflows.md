@@ -1,0 +1,24 @@
+> A copy of [docs/almanac/solutions/github-workflows.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/solutions/github-workflows.md) at commit `1eb38f5`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+
+# GitHub workflows and the loop
+
+- A step of a workflow is a script of `scripts/devops/`, runnable by hand.
+- A job takes its scripts from `development`, not from the branch it
+  works on, which may be older.
+- Bots work through their own branches: Dependabot `dev/dependabot`,
+  Jarvis (Copilot) `dev/Jarvis`. Their pull requests open against master
+  whatever is set; `bots.yml` turns them, merges them, checks the branch
+  on its own commit and `bots-land.yml` lands it.
+- A workflow never checks out a ref given from outside in a privileged
+  run: the branch is dispatched to `checks.yml` instead.
+- Runs of a pull request that a workflow opened wait for a person:
+  approving them is the owner's.
+- The version is bumped in pre-commit, before the message is checked: a
+  header over 100 characters leaves the bump behind.
+
+## Cases
+
+- [Dependabot's pull requests do not land by themselves](Almanac-cataclistics-dependabot-flow)
+- [Checks of a pull request opened by a workflow wait for a person](Almanac-cataclistics-action-required)
+- [A refused commit leaves its version bump behind](Almanac-cataclistics-bump-left-behind)
+- [Copilot's pull requests open against master](Almanac-cataclistics-copilot-prs-to-master)

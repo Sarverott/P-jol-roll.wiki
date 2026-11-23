@@ -1,0 +1,29 @@
+> A copy of [docs/almanac/cataclistics/bump-left-behind.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/cataclistics/bump-left-behind.md) at commit `1eb38f5`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+
+---
+id: bump-left-behind
+labels: [bug]
+status: solved
+issue:
+---
+
+# A refused commit leaves its version bump in the working tree
+
+**Status:** solved · **Topic:** [github-workflows](Almanac-solutions-github-workflows) ·
+**Chain:** `commit → hook:bump-version → commitlint:header-too-long → version:left-behind`
+
+## What happened
+
+Twice a commit was refused for a header over 100 characters, and `package.json` with its copies stayed bumped.
+
+## Cause
+
+The bump runs in pre-commit, before commit-msg checks the message.
+
+## Solution
+
+Headers stay short (`flow:land` too); when it happens, `npm pkg set version=<previous>` and `task version:sync` put it back. Earlier a hook stopped after the bump for Biome, so the bump runs after Biome.
+
+## Seen
+
+- 2026-11-22: phases 15-17

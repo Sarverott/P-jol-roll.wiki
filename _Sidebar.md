@@ -1,13 +1,62 @@
-### random text from rejections library of some old BOS throwbox:
+**[Home](Home)**
 
-```
+**[Devlog](Devlog)**
 
-great place
+- [BRAINSTORM: open questions](Devlog-BRAINSTORM)
+- [INQUIRIES: work asked for in the owner's own words](Devlog-INQUIRIES)
+- [ORDERS: the owner's decisions](Devlog-ORDERS)
+- [PROPOSALS: ideas in debate](Devlog-PROPOSALS)
+- [ROADMAP](Devlog-ROADMAP)
+- [TODO](Devlog-TODO)
+- [VISION](Devlog-VISION)
+- [unified code of law](Devlog-scrapnote-1791881492510)
+- [refers as response to ideas in "../agents/ideas.md"](Devlog-scrapnote-1791920000154)
+- [third-party references left out of the README](Devlog-scrapnote-1795303854040)
+- ['map of functionalities: every way the project runs, what each can do'](Devlog-scrapnote-1795373814912)
 
-at least if you are
+**[Almanac](Almanac)**
 
-**Sidequest Bartender**
+- [FAQ](Almanac-faq)
+- [Containers](Almanac-solutions-containers)
+- [Dependencies](Almanac-solutions-dependencies)
+- [GitHub workflows and the loop](Almanac-solutions-github-workflows)
+- [Hugging Face](Almanac-solutions-hugging-face)
+- [Texts of PDFs](Almanac-solutions-pdf-texts)
+- [The repository](Almanac-solutions-repository)
+- [Security](Almanac-solutions-security)
+- [The source API](Almanac-solutions-source-api)
+- [The terminal](Almanac-solutions-terminal)
+- [Translations](Almanac-solutions-translations)
+- [The viewer](Almanac-solutions-viewer)
 
-then come here and build coasy sidebar please
+**Cases**
 
-```
+- [Checks of a pull request opened by a workflow wait for a person](Almanac-cataclistics-action-required)
+- [Machine translation changes names and identifiers](Almanac-cataclistics-argos-mangles-names)
+- [Biome's formatter of HTML breaks a Vue attribute with a string inside](Almanac-cataclistics-biome-html-quotes)
+- [A refused commit leaves its version bump in the working tree](Almanac-cataclistics-bump-left-behind)
+- [A batch landed after its checks ran, before its last change](Almanac-cataclistics-checked-before-last-change)
+- [The first CodeQL scan: 15 alerts, one of them a real path injection](Almanac-cataclistics-codeql-first-scan)
+- [The release image does not build: the viewer imported a file outside src/ by ?raw](Almanac-cataclistics-container-bundler-imports)
+- [The release image does not build: language packs left out of the Docker context](Almanac-cataclistics-container-missing-locales)
+- [Copilot's pull requests open against master](Almanac-cataclistics-copilot-prs-to-master)
+- [A damaged PDF stops the whole text run](Almanac-cataclistics-damaged-pdf)
+- [Dependabot's pull requests do not land by themselves](Almanac-cataclistics-dependabot-flow)
+- [`gather:changes` fails: the API wants a time, not a day](Almanac-cataclistics-eli-changes-400)
+- [`npm audit fix --force` moved packages backwards](Almanac-cataclistics-forced-audit-downgrade)
+- [The media submodule points at an empty commit, then breaks the lint](Almanac-cataclistics-gist-submodule)
+- [The git hooks printed errors and let every commit through](Almanac-cataclistics-hooks-never-blocked)
+- [Hugging Face takes a markdown text for a binary file and refuses the commit](Almanac-cataclistics-hub-binary-text)
+- [Hugging Face refuses the 129th commit of an hour](Almanac-cataclistics-hub-commit-limit)
+- [The demo space keeps files of its old version](Almanac-cataclistics-hub-push-never-deletes)
+- [The viewer cannot read the vectors](Almanac-cataclistics-hyparquet-zstd)
+- [Translations of what Vue renders later cannot be tested in linkedom](Almanac-cataclistics-i18n-test-dom)
+- [Notices of changed files stop when two api servers run](Almanac-cataclistics-inotify-watches)
+- [Ctrl+C in a task of the launcher does not stop it](Almanac-cataclistics-launcher-ctrl-c)
+- [The internal DNS does not start](Almanac-cataclistics-mdns-port)
+- [A fresh install has no `task` binary](Almanac-cataclistics-npm-install-scripts)
+- [The map of the law shows hidden edges in wrong colours](Almanac-cataclistics-sigma-edges)
+- [The demo space writes its cache into the bucket](Almanac-cataclistics-space-cache-in-bucket)
+- [The producer of some PDFs reads as Chinese](Almanac-cataclistics-utf16-producer)
+- [The index of language packs is missing from the viewer](Almanac-cataclistics-vite-glob-dotfiles)
+- [The web interface of the workflows lists none](Almanac-cataclistics-workflow-web-manifest)
