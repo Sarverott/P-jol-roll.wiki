@@ -1,4 +1,4 @@
-> A copy of [docs/almanac/cataclistics/bump-left-behind.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/cataclistics/bump-left-behind.md) at commit `700a395`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/almanac/cataclistics/bump-left-behind.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/cataclistics/bump-left-behind.md) at commit `43e297b`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 ---
 id: bump-left-behind
