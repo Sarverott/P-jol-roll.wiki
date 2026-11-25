@@ -21,6 +21,7 @@
 - [Dependencies](Almanac-solutions-dependencies)
 - [GitHub workflows and the loop](Almanac-solutions-github-workflows)
 - [Hugging Face](Almanac-solutions-hugging-face)
+- [Language models](Almanac-solutions-models)
 - [Texts of PDFs](Almanac-solutions-pdf-texts)
 - [The repository](Almanac-solutions-repository)
 - [Security](Almanac-solutions-security)

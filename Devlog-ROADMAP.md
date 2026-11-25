@@ -1,4 +1,4 @@
-> A copy of [docs/devlog/ROADMAP.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/devlog/ROADMAP.md) at commit `43e297b`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/devlog/ROADMAP.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/devlog/ROADMAP.md) at commit `c126400`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 # ROADMAP
 
@@ -27,8 +27,9 @@ closed before the rule; their one bump makes `0.1.0`.
 | M1: standing on its own feet | 0, 1, 2, 3 | install and check from clean, say what it does, live in the BOS loop |
 | M2: seen and spread | 4, 5 | present itself on a website, gather on more than one machine |
 | M3: run as services | 6, 7, 8, 9 | start with `task`, run every part as a container, logs in one place |
-| M4: read by a model | 10-33 (18-21, 23-28: the loop's own upkeep on the way) | PDF texts into markdown, a dataset for training; every function in every interface; the law mastermind (Q18): deepseek-R1 in Ollama and on Hugging Face, a qwen agent in the shell, social simulations by MiroFish or OASIS, a Python stack |
-| M5: no centre | 34-38 | torrents pointed to by IPFS, a WireGuard network with load balancing, mirrors per voivodeship or district, no central infrastructure (Cosmos SDK) - modular, one part at a time (Q10); a Go stack for these circuits, ESP32 boards as off-grid mesh nodes (PP4); devices of the person in the desktop app: printers, phones, FIDO keys for signing (Q17) |
+| M4: read by a model (closed in phase 36, November 2026) | 10-36 (18-21, 23-29: the loop's own upkeep on the way) | PDF texts into markdown, a dataset for training; every function in every interface; the law mastermind (Q18): deepseek-R1 in Ollama and on Hugging Face, a qwen agent in the shell, social simulations (the project's own bubble in place of MiroFish or OASIS), a Python stack; the code of law analysed, improvements proposed |
+| M5: no centre | 37-40, 48 | torrents pointed to by IPFS, a WireGuard network with load balancing, mirrors per voivodeship or district, no central infrastructure (Cosmos SDK) - modular, one part at a time (Q10); a Go stack for these circuits, ESP32 boards as off-grid mesh nodes (PP4); devices of the person in the desktop app: printers, phones, FIDO keys for signing (Q17) |
+| M6: the whole public law, an open state (closed in phase 47, November 2026) | 41-47 | sources that hold (the courts' own portals); international law adopted by Poland; public tenders and local and regional law; the declaration of transparency - every public office's contacts, place and address space; reports to the authorities by mail; mirrors of the repository on five more platforms; the announcements on six channels |
 
 The milestones and the phases live on GitHub too (phase 28): a milestone of
 the repository per milestone here, an issue per phase in its milestone

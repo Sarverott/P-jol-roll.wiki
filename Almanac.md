@@ -1,4 +1,4 @@
-> A copy of [docs/almanac/README.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/README.md) at commit `43e297b`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/almanac/README.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/README.md) at commit `c126400`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 # Almanac
 
@@ -62,6 +62,7 @@ into the page.
 | [The viewer](Almanac-solutions-viewer) | [sigma's edges](Almanac-cataclistics-sigma-edges) · [parquet in zstd](Almanac-cataclistics-hyparquet-zstd) · [two servers, no notices](Almanac-cataclistics-inotify-watches) |
 | [The source API](Almanac-solutions-source-api) | [`/changes` wants a time](Almanac-cataclistics-eli-changes-400) |
 | [The terminal](Almanac-solutions-terminal) | [Ctrl+C in the launcher](Almanac-cataclistics-launcher-ctrl-c) · [no workflows in the web interface](Almanac-cataclistics-workflow-web-manifest) |
+| [Language models](Almanac-solutions-models) | (phase 30, lines only) |
 | [The repository](Almanac-solutions-repository) | [the media submodule](Almanac-cataclistics-gist-submodule) · [checked before the last change](Almanac-cataclistics-checked-before-last-change) |
 
 ## Topics

@@ -1,4 +1,4 @@
-> A copy of [docs/almanac/faq.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/faq.md) at commit `43e297b`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/almanac/faq.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/faq.md) at commit `c126400`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 # FAQ
 

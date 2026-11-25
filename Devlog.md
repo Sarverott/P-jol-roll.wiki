@@ -1,4 +1,4 @@
-> A copy of [docs/devlog/README.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/devlog/README.md) at commit `43e297b`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/devlog/README.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/devlog/README.md) at commit `c126400`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 # devlog
 
@@ -56,6 +56,13 @@ The markdown here is the source; two places show it and are made from it:
 - **The wiki**: a copy of this devlog and of the almanac, `task docs:wiki`
   (the submodule `docs/wiki`). The website of the documentation links there
   instead of publishing them.
+
+- **The discussion of announcements** (#107, phase 29): the workflows say
+  there what happened - the steps ticked on `development` with the phases
+  and milestones they finished (`devlog.yml`), a phase closed on its way to
+  `master` (`phase-close`), a release and how each of its jobs ended
+  (`release.yml`). `scripts/devops/github/announce.py`; `task
+  github:announce -- --dry ...` shows a comment without posting it.
 
 An issue or a wiki page changed by hand is overwritten by the next run:
 answer in ORDERS.md, ask in INQUIRIES.md.

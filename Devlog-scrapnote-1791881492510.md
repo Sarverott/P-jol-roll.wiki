@@ -1,4 +1,4 @@
-> A copy of [docs/devlog/scrapnote-1791881492510.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/devlog/scrapnote-1791881492510.md) at commit `43e297b`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/devlog/scrapnote-1791881492510.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/devlog/scrapnote-1791881492510.md) at commit `c126400`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 
 # unified code of law

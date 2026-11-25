@@ -1,4 +1,4 @@
-> A copy of [docs/almanac/cataclistics/copilot-prs-to-master.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/cataclistics/copilot-prs-to-master.md) at commit `43e297b`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/almanac/cataclistics/copilot-prs-to-master.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/cataclistics/copilot-prs-to-master.md) at commit `c126400`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 ---
 id: copilot-prs-to-master

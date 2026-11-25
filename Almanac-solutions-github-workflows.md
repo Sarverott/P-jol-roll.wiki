@@ -1,4 +1,4 @@
-> A copy of [docs/almanac/solutions/github-workflows.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/solutions/github-workflows.md) at commit `43e297b`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
+> A copy of [docs/almanac/solutions/github-workflows.md](https://github.com/Sarverott/P-jol-roll/blob/development/docs/almanac/solutions/github-workflows.md) at commit `c126400`, made by `task docs:wiki`. It is written there; a change here is lost with the next copy.
 
 # GitHub workflows and the loop
 
@@ -19,6 +19,10 @@
   never a project of a user: the devlog's board is brought from a terminal
   (`task github:devlog`, gh with the scope `project`), the issues by
   `devlog.yml` as well (phase 28).
+- An event made by the workflow's token starts no other workflow: a
+  release published by `release.yml` or a push of its merge back never
+  reaches a workflow listening for them, so the discussion of announcements
+  is written by the job that made the event, as its last step (phase 29).
 
 ## Cases
 
